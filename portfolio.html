@@ -1,103 +1,76 @@
 <html>
-	<head>
-		<title>portfolio</title>
-	</head>
-	<style>
+<head>
+    <title>portfolio</title>
+    <link rel="stylesheet" type="text/css" href="./main.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="icon" href="images/favicon.ico">
+    <meta charset="UTF-8">
+</head>
 
-      @Keyframes fadeEffect {
-        from {opacity: 0; margin-top:50%;}
-        to {opacity: 1;}
-      }
-      @Keyframes fadeEffect2 {
-        from {opacity:0;}
-        to {opacity:1;}
-      }
-
+<style>
 	body {
-		background-image:URL(./images/waterani.gif);
+		background-image:URL("./images/tl_dlc_vw_casino_floor_01.png");
 		background-size:10%;
 	}
+    	.pdf {
+        	width: 100%;
+        	aspect-ratio: 4 / 3;
+    	}
+    	.pdf,
+    	html,
+    	body {
+        	height: 100%;
+        	margin: 0;
+        	padding: 0;
+		padding-bottom:100px;
+    	}
 
-	.mainbox {
-		background-color:#FFFFBB;
-		width:80%;
-		height:80%;
-		margin:auto;
-		margin-top:80px;
-		text-align:center;
-		padding-bottom:50px;
-	}
-	h1 {
-		color:white;
-		font-size:100px;
-		margin-top:40px
-	}
+</style>
 
-    .img-container {
-      width:370px;
-      height:370px;
-      animation: fadeEffect 3s;
-      display:inline-block;
-      background-size: cover;
-      background-position: center;
-      transition: box-shadow 0.3s ease-in-out;
-      text-align: center;
-      flex: 5 5 200px;
-    }
-    .img-container:hover {
-        box-shadow: 0px 0px 40px 20px #FC5D38;
-        position: relative;
-        z-index: 100;
-    }
-    .img-viewer {
-        background-color:rgba(0,0,0,0.5);
-        height:100%;
-        width:100%;
-        position:fixed;
-        bottom:0;
-        display:none;
-        animation: fadeEffect2 0.5s;
-        z-index: 200;
-        color:white;
-        text-align:center;
-        font-size:40px;
-        overflow: scroll;
-      }
-
-	</style>
-	<body>
-		<div class="mainbox">
-			<h1>welcome to my portfolio</h1>
-          <div class="img-container" style="background-image:url('images/non-digital/WhatsApp Image 2025-02-24 at 7.29.06 PM.jpeg');" onclick="openviewer(this,'intaglio printed self portrait 3/3')"></div>
-			
+<body>
+	<div class="mainbody">
+		<h1>portfolio of yosef elkararti</h1>
+		<h1>youtherthyf</h1>
+		
+		<h2>3D characters</h2>
+		<div class="artgallery">
+			<a href='./images/levivo final example.png'><img src='./images/levivo final example.png'></a>
+			<a href='./images/2025-01-23_14-28.png'><img src='./images/2025-01-23_14-28.png'></a>
+			<a href='./images/2025-01-23_14-27.png'><img src='./images/2025-01-23_14-27.png'></a>
 		</div>
+		<br>
+		<div class="artgallery">
+			<a href='./images/2026-08-05_19-17.png'><img src='./images/2026-08-05_19-17.png'></a>
+			<a href='./images/2026-08-05_19-16.png'><img src='./images/2026-08-05_19-16.png'></a>
+		</div>
+		<h2>illustrations</h2>
+		<div class="artgallery">
+			<a href='./images/finished/danteog.png'><img src='./images/finished/danteog.png'></a>
+			<a href='./images/finished/2818367_youtherthyf_junk-warrior-ink-drawing.jpg'><img src='./images/finished/2818367_youtherthyf_junk-warrior-ink-drawing.jpg'></a>
+			<a href='./images/finished/la vista cafe owner.jpg'><img src='./images/finished/la vista cafe owner.jpg'></a>
+			<a href='./images/finished/tumblr_66a9ddbdb551c0639689acc8cdf0c0b7_9d4e2b23_540.jpg'><img src='./images/finished/tumblr_66a9ddbdb551c0639689acc8cdf0c0b7_9d4e2b23_540.jpg'></a>
+		</div>
+		<h2>3D animation</h2>
+		<div class="artgallery">
+			<iframe title="vimeo-player" src="https://player.vimeo.com/video/1207117061?h=fdf3d44161" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe>
+		</div>
+		<h2>package design</h2>
+		<div class="artgallery">
+			<a href='./images/packaging/medbox.png'><img src='./images/packaging/medboxsmall.png'></a>
+			<a href='./images/packaging/medbox2.png'><img src='./images/packaging/medbox2small.png'></a>
+			<video width="400" controls>
+  				<source src="./images/packaging/medboxrotate0001-0047.mp4" type="video/mp4">
+			</video>
+		</div>
+		<h2>Logo & visual identity design</h2>
+		<div class="artgallery">
+			<a href='./images/logoexamples/Le1.png'><img src='./images/logoexamples/Le1.png'></a>
+			<a href='./images/logoexamples/Le2.png'><img src='./images/logoexamples/Le2.png'></a>
+			<a href='./images/logoexamples/le3.png'><img src='./images/logoexamples/le3.png'></a>
+			<a href='./images/logoexamples/Le4.png'><img src='./images/logoexamples/Le4.png'></a>
+			<a href='./images/logoexamples/Le5.png'><img src='./images/logoexamples/Le5.png'></a>
+		</div>
+	</div>
+</body>
 
-
-      <!--image viewer-->
-      <div class="img-viewer" onclick="closeviewer()">
-        <img src="https://youtherthyf-madehouse.neocities.org/images/cat.png" alt="" style="margin-left:auto;margin-right:auto;margin-top:30px;height:70%;" class="viewer-img">
-        <p class="viewer-text" style="width:80%;margin:auto;"></p>
-      </div>
-
-
-
-    <script type="application/javascript">
-      // image viewer:
-      function openviewer(imgclicked, imgdec) {
-        
-        var imgfile = imgclicked.style.backgroundImage.replace('url("','').replace('")','');
-
-        document.getElementsByClassName('img-viewer')[0].style.display= "block";
-        document.getElementsByClassName('viewer-img')[0].src= imgfile;
-        document.getElementsByClassName('viewer-text')[0].innerHTML= imgdec;
-        
-      }
-
-      function closeviewer() {
-        document.getElementsByClassName('img-viewer')[0].style.display= "none";
-      }  
-
-      // tabs code:
-	</script>
-	</body>
 </html>
